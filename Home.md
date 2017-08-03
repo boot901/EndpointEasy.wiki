@@ -1,5 +1,5 @@
 
-#Welcome to the EndpointEasy wiki!
+# Welcome to the EndpointEasy wiki!
 
 click a link to find out more about EndpointEasy
 ### [[addUsage|addUsage]]
