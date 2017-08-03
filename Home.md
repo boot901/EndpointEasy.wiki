@@ -2,7 +2,7 @@
 Welcome to the EndpointEase wiki!
 
 ### addUsage
-### [StartConfig|StartConfig]
+### [[StartConfig|StartConfig]]
 ### recover
 ### FullConfig
 
